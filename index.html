@@ -10,9 +10,19 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 </head>
 <body>
-    <div id="list">
-        <h2>TO-DO LIST</h2>
-        
+    <div class="ToDo-App">
+        <div class="list">
+            <h2>TO-DO LIST <img src="images/icon.png"></h2>
+            <div class="row">
+                <input type="text" id="input-box" placeholder="Add your to-do">
+                <button>Add</button>
+            </div>
+            <ul id="list-container">
+                <li class="checked">Item 1</li>
+                <li>Item 2</li>
+                <li>Item 3</li>
+            </ul>
+        </div>    
     </div>
 </body>
 </html>
